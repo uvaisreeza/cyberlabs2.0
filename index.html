@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cyberlab student cybersecurity workbench">
+<title>Cyberlab | Student cybersecurity workbench</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#dashboard"><span class="mark"><svg width="26" height="29" viewBox="0 0 26 29" fill="none"><path d="M13 1.5 24 6v9.4c0 5-4.5 9.3-11 12.1C6.5 24.7 2 20.4 2 15.4V6L13 1.5Z" stroke="currentColor" stroke-width="1.8"/><path d="M17 10a5 5 0 1 0 0 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Cyber<span class="accent">lab</span><small>STUDENT WORKBENCH</small></span></a>
+  <nav>
+    <div class="navlabel">WORKSPACE</div>
+    <button class="nav active" data-view="dashboard"><span>▦</span> Overview</button>
+    <button class="nav" data-view="catalog"><span>⌘</span> Tool directory <em>119</em></button>
+    <button class="nav" data-view="labs"><span>◇</span> Practice labs</button>
+    <button class="nav" data-view="coach"><span>✳</span> Security coach</button>
+    <button class="nav" data-view="findings"><span>▤</span> My findings</button>
+    <button class="nav" data-view="saved"><span>☆</span> Saved tools</button>
+    <div class="navlabel categories">TOOL CATEGORIES</div>
+    <div id="sidebar-cats"></div>
+  </nav>
+  <div class="sidebar-bottom"><span class="status-dot"></span><div>Student workspace<small>Free • Browser-local</small></div></div>
+</aside>
+<main>
+  <header class="topbar"><button id="mobile-menu" class="icon-btn" aria-label="Toggle navigation">☰</button><div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div><button id="global-search" class="search-shortcut"><span>⌕</span> Find a tool <kbd>/</kbd></button><div class="avatar" title="Student workspace">ST</div></header>
+  <div class="content" id="content"></div>
+</main>
+</div>
+<dialog id="tool-modal"><div class="modal-content" id="modal-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="tools.js"></script><script src="app.js"></script>
+</body></html>
